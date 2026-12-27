@@ -21,9 +21,8 @@ Aspiring **Data Analyst** with AI/ML training. I like cleaning messy data, explo
 | [Heart Disease Risk Prediction](https://github.com/kamavamsi/heart-disease-prediction) | Classifies heart disease risk from patient health data (Random Forest, 86% accuracy). |
 | [Rainfall Time Series Forecasting](https://github.com/kamavamsi/rainfall-time-series-forecasting) | Forecasts 12 months of rainfall with Holt-Winters models (MAE 82.8 on total rainfall). |
 | [Pneumonia Detection from Chest X-rays](https://github.com/kamavamsi/pneumonia-chest-xray-detection) | CNN that classifies chest X-rays as normal or pneumonia (95.5% test accuracy). |
-| [Cell Phone Price Range Prediction](https://github.com/kamavamsi/cellphone-price-range-prediction) | Classifies phones into 4 price ranges from their specifications (97.5% accuracy). |
-| [Traffic Sign Classification](https://github.com/kamavamsi/traffic-sign-classification) | CNN that classifies 43 traffic sign categories (95.7% test accuracy). |
-| [Indian Sign Language Recognition](https://github.com/kamavamsi/indian-sign-language-recognition) | CNN that recognises 24 sign language letters from images (99.5% test accuracy). |
+
+Three more projects (cell phone price range, traffic sign and Indian sign language recognition) are in [data-science-ai-projects](https://github.com/kamavamsi/data-science-ai-projects).
 
 ## Certifications
 
